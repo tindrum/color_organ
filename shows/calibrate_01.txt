@@ -1,0 +1,6 @@
+*off; 
+@0 blue orange pink green yellow red blue orange pink green yellow red blue orange pink green yellow 2*(red) blue orange pink green yellow blue 
+add @25 orange pink green yellow red blue orange pink green yellow red 300000 480000 600000 780000 000040 000060 000080 0000A0 0000C0 900000 A80000 C00000 D80000 F00000 
+add @50 003000 004800 006000 007800 009000 00A800 00C000 00D000 00F000 red orange blue yellow green pink orange blue red yellow green pink 011 022 033 044 
+add @75 055 066 077 088 099 0AA 0BB 0CC 0DD 0EE 0FF FF0 220 330 440 550 660 770 880 990 AA0 BB0 CC0 DD0 EE0 12*(red) 10*(yellow) 8*(red) 3*(gold) blue 5*(gold) 4*(white) 2*(red) 2*(yellow) 
+add @150 4*(red) 7*(pink) 2*(green) 2*(magenta) 2*(green) 2*(magenta) 2*(green) 2*(magenta)

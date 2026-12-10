@@ -55,7 +55,7 @@
 #include "pixelstream.h"
 #include "secrets.h"   // WIFI_SSID, WIFI_PASSWORD, OTA_PASSWORD (gitignored)
 
-#define HOSTNAME_BASE "vmini"
+#define HOSTNAME_BASE "vtrain"
 
 // ============================================================================
 // GLOBAL STATE

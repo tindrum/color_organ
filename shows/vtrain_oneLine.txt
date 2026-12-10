@@ -1,0 +1,10 @@
+// clear then set wheels
+*off; 2* ( gold 2* 222 gold 2* 222) 2* ( gold 2* 222 gold 2* 222) 2* ( gold 2* 222 gold 2* 222)    3* ( gold 2* 222 )  3* ( gold 2* 222 )  1* (red green green green red)  2* ( gold 2* 222 gold 2* 222)  5* ( 222 444 BBB EEE 999 444)  
+// star car 
+add @102 12* (red)  13* (gold)  8* (red)  7* (e0d000 d0d000 )  1* (ff0f00)  4* (blue)  2*(magenta)  2*(orange)  4*(magenta)  
+// snowman car
+add @162 12*(red)  12*(gold)  6*(red)  4*(blue)  3*(green)  1*(red)  3*(green)  2*(blue)  1*(yellow)  1*(red)  3*(white)  4*(magenta)  2*(red)  3*(blue)  1*(yellow)  2*(green)  
+// tree car 
+add @208 13* (red)  14*( gold )  9* (red )  1* (white)  3*(blue)  1*(white)  1*(blue)  1*(white)  1*(blue)  1*(white)  3*(red)    5*(green)  1*(yellow)  4*(green)  
+// engine and tender behind 
+add @266 4*(red)  9*(gold)  12*( red )  10* (blue)  13* (red)  5*(green)  6*(blue)  4*(green)  6*(gold)  1*(red)  2*(gold)  8*(green)  4*(red)    

@@ -24,8 +24,8 @@
 #define BUTTON_LOCKOUT_MS   1500  // minimum time between accepted presses
 
 // ---------------------------------------------------------------- strip
-#define MAX_PIXELS          500
-#define DEFAULT_PIXELS      120
+#define MAX_PIXELS          800
+#define DEFAULT_PIXELS      728
 
 // ---------------------------------------------------------------- timing
 #define MODE_SWITCH_RED_MS        1000u

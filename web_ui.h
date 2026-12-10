@@ -252,7 +252,7 @@ void pageModeButton(Mode m, const char *cssClass, const char *href, const char *
 }
 
 void sendRootPage() {
-  pageHead("vTree-mini Control", "vTree-mini Control");
+  pageHead("Color Train Control", "Color Train Control");
   if (g_safeMode) {
     page.print("<div class='warn'>SAFE MODE: the firmware crashed repeatedly right after boot, "
                "so it started with the LEDs off. Pick a mode to resume, and check "

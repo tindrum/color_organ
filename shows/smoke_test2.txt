@@ -1,0 +1,15 @@
+// Smoke Test
+// run with --loop
+//
+// physical loc's from 71 to 100, 
+// is 30 pixels
+// prime factors are 2, 3, 5,
+// so can divide smoke effect by multiples of those
+//
+// This uses a pattern of five pix, offset each time
+@72 4*(F88 D66 B44 933 722) @92 2*(722 933 B44 D66 F88) ~100
+@72 4*(722 F88 D66 B44 933) @92 2*(933 B44 D66 F88 722) ~100
+@72 4*(933 722 F88 D66 B44) @92 2*(B44 D66 F88 722 933) ~100
+@72 4*(B44 933 722 F88 D66) @92 2*(D66 F88 722 933 B44) ~100
+@72 4*(D66 B44 933 722 F88) @92 2*(F88 722 933 B44 D66) ~100
+
