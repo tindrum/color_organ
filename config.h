@@ -25,7 +25,7 @@
 
 // ---------------------------------------------------------------- strip
 #define MAX_PIXELS          400
-#define DEFAULT_PIXELS      400
+#define DEFAULT_PIXELS      371
 
 // ---------------------------------------------------------------- timing
 #define MODE_SWITCH_RED_MS        1000u
