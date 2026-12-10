@@ -68,11 +68,16 @@ bass-heavy vs. bright tracks with no manual tuning.
 `python3 tools/pixelpaint.py <device>` switches the device to pixel stream mode and
 lets you type pictures (`20*red 20*green *blue`, `25*(warm warm off off)`, `@50 10*fff`);
 `--demo` streams a moving rainbow. Frames and timing are handled on the PC: `;` separates frames, `~500` holds one for 500 ms, and `--loop`, `--delay` and `--file` play a sequence (`"*red ~500 ; *green ~500" --loop`). The device listens on UDP port 4210 while that mode
-is selected; the packet format (start flag, run-length colour runs, end flag) is
+is selected; the packet format (start flag, run-length colour runs or raw red/green/blue/intensity pixels, end flag) is
 documented at the top of `pixelstream.h`. The mode is never saved: after a restart the
 device returns to the last other mode.
 
+If pictures arrive unreliably, `python3 tools/streamtest.py <device>` measures how many
+packets the WiFi link loses: it sends random frames at several speeds, compares what was
+sent with what the device counted, and puts the device back in its mode afterwards.
+
 How to write a show (frames, holds, files, generating movement): [docs/WRITING_SHOWS.md](docs/WRITING_SHOWS.md).
+To find where things are on the string with the arrow keys: [docs/LEDSPAN.md](docs/LEDSPAN.md).
 
 ## Source layout
 

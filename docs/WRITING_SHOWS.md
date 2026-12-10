@@ -116,12 +116,64 @@ for step in range(pixels):
     time.sleep(0.03)
 ```
 
+## Brightness
+
+Put a comma and a level after a colour to dim it. The level is in hex, one or
+two digits; out of the box the scale is `0` (off) to `ff` (full):
+
+```
+*red,80                     the whole strip red at half brightness
+5*gold,40 5*gold,80 5*gold  three steps up to full
+3*(red green),20            a level on a group dims everything in it
+```
+
+Two hex digits per pixel is a lot to write by hand, so you can pick a smaller
+scale. A line that says `levels 0-8` makes `0` off and `8` full for every frame
+after it (`--levels 0-8` on the command line does the same for the whole run):
+
+```
+levels 0-8
+*blue,1 ~200
+*blue,2 ~200
+*blue,4 ~200
+*blue,8 ~200
+```
+
+The scale is written in decimal (`0-8`, `0-16`, `0-255`); the levels in the
+frames are always hex, so a scale up to `0-15` needs only one digit (`red,0` to
+`red,f`), and on `0-16` full is `red,10`. The script spreads your scale evenly
+over the device's 0-255, and a level outside the scale is reported as an error.
+A level is never mistaken for a colour: `red,green` and `red,f00` are still two
+pixels. Brightness is worked out on the computer and sent as ordinary colours,
+so it works with any firmware.
+
+### A brightness for every pixel from Python (raw pixels, firmware 2.4.0 or newer)
+
+`dev.send_raw()` takes a list with one entry per pixel, `(red, green, blue)` or
+`(red, green, blue, intensity)`. Intensity 255 is the colour as given and 0 is
+off, so a pixel can be faded without working out a new colour for it:
+
+```python
+if not dev.supports_raw():
+    sys.exit("this firmware is too old for raw pixels")
+for level in range(0, 256, 5):
+    dev.send_raw([(255, 170, 0, level)] * pixels)     # the whole strip fades up in gold
+    time.sleep(0.03)
+```
+
+Every pixel costs four bytes whatever its colour, and one network packet holds
+365 of them; a longer strip is sent as two packets. `dev.send_raw(list, first=100,
+clear=False)` paints only the pixels from 100 onwards and leaves the rest alone.
+`python3 tools/pixelpaint.py <device> --demo --raw` shows it working.
+
 ## Good to know
 
 - **Brightness.** Colours are scaled by the global brightness on the device's
   main page, so `ffffff` is only full white with the slider at 255.
-- **Speed.** 30 frames a second (`~33`) has been tested and every frame was
-  shown. Much shorter holds may drop frames.
+- **Speed.** 30 frames a second (`~33`) is a safe target. Measured on a 200-bulb
+  string: at 30 every frame was shown, at 60 all but one or two in 240, and
+  asking for 100 gave about 90. A longer string is slower in proportion (the
+  LEDs take 30 microseconds each), so 400 bulbs top out near 65.
 - **The computer has to stay on.** The show runs on the PC. If the script stops,
   the strip keeps the last frame.
 - **Not remembered.** After a restart or power cut the device returns to its
