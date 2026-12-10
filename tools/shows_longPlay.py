@@ -101,14 +101,22 @@ def run_cycle():
         stop_gracefully(proc)
         raise
 
-    # 2. Train Accelerating, wait for it to finish
+    # 2. Train preparing to leave station, wait for it to finish
+    # ALL ABOARD!
+    print(f"Running: {COMMAND_TRAIN_LEAVING_STATION}")
+    run_step(COMMAND_TRAIN_LEAVING_STATION)
+
+    # Pause
+    time.sleep(SHOW_PAUSE_SECONDS)
+
+    # 3. Train Accelerating, wait for it to finish
     print(f"Running: {COMMAND_TRAIN_ACCEL}")
     run_step(COMMAND_TRAIN_ACCEL)
 
     # Pause
     time.sleep(SHOW_PAUSE_SECONDS)
 
-    # 3. Train running full, in its own process group
+    # 4. Train running full, in its own process group
     print(f"Starting: {COMMAND_TRAIN_RUNNING}  (for {RUN_SECONDS_moving} seconds)")
     if IS_WINDOWS:
         kwargs = {"creationflags": subprocess.CREATE_NEW_PROCESS_GROUP}
@@ -129,7 +137,7 @@ def run_cycle():
         stop_gracefully(proc)
         raise
 
-    # 2. Train Accelerating, wait for it to finish
+    # 5. Train Accelerating, wait for it to finish
     print(f"Running: {COMMAND_TRAIN_DECEL}")
     run_step(COMMAND_TRAIN_DECEL)
 
