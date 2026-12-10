@@ -1,0 +1,125 @@
+// vTree Train physical light layout program
+// 000 - 101 Wheels and smoke
+// Star car wheels
+2* ( gold 2* 222 gold 2* 222)
+
+// Snowman Car wheels
+2* ( gold 2* 222 gold 2* 222)
+
+// Present-tree car wheels
+2* ( gold 2* 222 gold 2* 222)
+
+// Engine & Tender behind wheels
+// back drive wheel
+3* ( gold 2* 222 )
+
+// front drive wheel
+3* ( gold 2* 222 )
+
+// piston arm
+1* (red green green green red)
+
+// small wheels
+2* ( gold 2* 222 gold 2* 222)
+
+// smoke plume
+5* ( 222 444 BBB EEE 999 444)
+
+
+
+// 102 - 727 Color Cars
+// BOXCAR
+// boxcar colors
+12* (red)
+13* (gold)
+8* (red)
+
+
+// star
+7* (e0d000 d0d000 )
+1* (ff0f00)
+
+// stocking
+4* (blue)
+2*(magenta)
+2*(orange)
+4*(magenta)
+
+// SNOWMAN
+// snowman car colors
+12*(red)
+12*(gold)
+6*(red)
+
+// snowman
+// body
+4*(blue)
+// mitten up
+3*(green)
+// collar scarf
+1*(red)
+// mitten down
+3*(green)
+// arm
+2*(blue)
+// collar scarf
+1*(yellow)
+1*(red)
+// face
+3*(white)
+// hat
+4*(magenta)
+2*(red)
+3*(blue)
+// scarf end
+1*(yellow)
+2*(green)
+
+// PRESENT TREE
+// boxcar
+13* (red)
+14*( gold )
+9* (red )
+// present
+1* (white)
+3*(blue)
+1*(white)
+1*(blue)
+1*(white)
+1*(blue)
+1*(white)
+// bow
+3*(red)
+
+//tree
+5*(green)
+1*(yellow)
+4*(green)
+
+// ENGINE AND TENDER
+// tender behind
+4*(red)
+9*(gold)
+12*( red )
+// window
+10* (blue)
+
+// engine
+13* (red)
+// wreath
+5*(green)
+6*(blue)
+4*(green)
+
+// cow catcher
+6*(gold)
+1*(red)
+2*(gold)
+
+// smoke stack
+8*(green)
+4*(red)
+
+// end
+
+

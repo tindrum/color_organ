@@ -1,0 +1,6 @@
+// vTrain light locations
+//   python3 tools/pixelpaint.py 10.0.0.44 --file shows/example.txt --loop
+//   python3 tools/pixelpaint.py 10.0.0.44 --file shows/show_debug.txt
+// Wheels and Smoke
+// Star Car
+*off; 2* (red yellow green blue magenta white)
