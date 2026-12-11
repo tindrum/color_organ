@@ -25,7 +25,7 @@ COMMAND_4 = "python3 tools/pixelpaint.py 10.0.0.43 --demo & python3 tools/pixelp
 
 PAUSE_SECONDS = 2
 SHOW_PAUSE_SECONDS = 0
-RUN_SECONDS_moving = 120  # two minutes
+RUN_SECONDS_moving = 45  # two minutes
 RUN_SECONDS_starting = 20  # two minutes
 RUN_SECONDS_stopping = 20  # two minutes
 RUN_SECONDS_station = 60  # two minutes
