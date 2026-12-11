@@ -1,0 +1,31 @@
+// trainLeaving.txt
+
+// this is a copy of quick-color.txt to get the sequence set up.
+//
+// will probably animate some train car stuff later.
+
+@0 111 222 gold 111 222 gold 111 222 gold 111 222 gold 111 222 gold 111 222 2*(gold) 111 222 gold 111 222 111  ~50
+add @25 222 gold 111 222 gold 111 222 gold 111 222 gold 111 222 gold 222  ~50
+add @040 111 0000A0 0000C0 gold 111 222 gold 000080 222 000060 000040 111  ~50
+add @52 gold 222 black gold 111 222 gold 111 gold  ~50
+add @061 222 gold 111 222 gold 111 222 gold 111 222 111  ~50
+add @072 784838 704030 683828 603020  ~50
+add @76 582818 784838 704030 683828 603020 582818 784838 704030 683828 603020 582818 784838  ~50
+add @88 704030 683828 603020 2*(582818) 603020 683828 704030 784838 582818 603020 683828 704030 784838  ~50
+add @102 red 6*(yellow) red 3*(yellow) 4*(magenta) 2*(888)  ~50
+add @119 blue 12*(888) 4*(blue) pink yellow 3*(pink) yellow pink 4*(magenta)  ~50
+add @147 pink 3*(red) yellow 2*(red) black 5*(red)  ~50
+add @160 black 3*(red) 6*(gold)  ~50
+add @170 3*(gold) 3*(magenta) 666 2*(green) 3*(666) 3*(green)  ~50
+add @186 666 606 green BB0 824 822 824 2*(blue)  ~50
+add @195 red 3*(blue) red 2*(blue) 606 666  ~50
+add @204 magenta BB0 2*(3F3) 2*(magenta) 3*(gold) 3*(red) black 5*(red) black red 3*(red) 8*(gold) red 3*(gold) 3*(magenta)  ~50
+add @241 066 444 3*(066) 444 5*(622) 444  ~50
+add @253 066 444 5*(magenta) 4*(060)  ~50
+add @264 gold 5*(060) magenta 3*(gold) 4*(red)  ~50
+add @278 black 5*(red) black 7*(red) 3*(gold)  ~50
+add @295 magenta 10*(magenta) 7*(611) 2*(gold) 3*(611) 3*(gold) magenta  ~50
+add @322 gold 2*(red) green red 3*(green) 6*(blue) green 2*(green) 3*(green)  ~50
+add @340 red 2*(red) 3*(292) 2*(800) 292 red 2*(800) 3*(292) green 292 red green 2*(red) yellow  ~50
+add @360 80F yellow 2*(red) 5*(yellow)  ~50
+add @369 red yellow red ~3000

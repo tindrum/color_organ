@@ -13,9 +13,9 @@ import time
 # Edit these to the terminal commands you want to run (exactly as you'd type them)
 COMMAND_INIT = "python3 tools/pixelpaint.py 10.0.0.44 --file shows/fcbuild.txt" 
 COMMAND_TRAIN_ACCEL = "python3 tools/pixelpaint.py 10.0.0.44 --file shows/trainAccel.txt"
-COMMAND_TRAIN_RUNNING = "python3 tools/pixlelpaint.py 10.0.0.44 --file shows/trainRunning.txt"
+COMMAND_TRAIN_RUNNING = "python3 tools/pixlelpaint.py 10.0.0.44 --file shows/trainRunning.txt --loop"
 COMMAND_TRAIN_DECEL = "python3 tools/pixelpaint.py 10.0.0.44 --file shows/trainDecel.txt"
-COMMAND_TRAIN_IN_STATION = "python3 tools/pixelpaint.py 10.0.0.44 --file shows/trainStation.txt"
+COMMAND_TRAIN_IN_STATION = "python3 tools/pixelpaint.py 10.0.0.44 --file shows/trainStation.txt --loop"
 COMMAND_TRAIN_LEAVING_STATION = "python3 tools/pixelpaint.py 10.0.0.44 --file shows/trainLeaving.txt"
 
 COMMAND_1 = "python3 tools/pixelpaint.py 10.0.0.44 --file shows/fcbuild.txt" 
