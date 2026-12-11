@@ -1,9 +1,6 @@
 // trainRunning.txt
-
 // just the wheels and smoke animating at full train speed 
-
 // Needs 120 frames. 
-
 // 
 
 
