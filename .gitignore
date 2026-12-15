@@ -4,6 +4,9 @@ secrets.h
 # Arduino build output
 build/
 
+# Apple Mac filesystem
+.DS_Store
+
 # KiCad local / cache files
 *-backups/
 *.kicad_prl
